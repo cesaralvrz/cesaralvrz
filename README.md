@@ -6,17 +6,6 @@
 [![Gmail Badge](https://img.shields.io/badge/-cesaralvrzll-c14438?style=social&logo=Gmail&logoColor=red&link=mailto:cesaralvrzll@gmail.com)](mailto:cesaralvrzll@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/cesaralvrz?label=Follow&style=social)](https://github.com/cesaralvrz) 
 
-* I am a Frontend Developer from [Asturias, Spain](https://www.youtube.com/watch?v=g4dUHEkAL4M&ab_channel=TurismoAsturias) 🇪🇸
-* Visit my [personal website](https://cesaralvarez.dev/) 
-* Techstack: `.js`, `.vue`, `.jsx`, `.ts`, `.css`, `.py` 
-* Founder of [Acadeller](https://github.com/Acadeller) 💡
-
-### GitHub Stats
-
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/cesaralvrz?cardType=github&theme=dracula&fontFamily=Roboto&preferLogin=false)](https://git.io/awesome-stats-card)
-
-![Most Used Languages](https://raw.githubusercontent.com/cesaralvrz/github-stats-transparent/output/generated/languages.svg)
-
 [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=102)](https://github.com/ellerbrock/open-source-badge/)
 
 
